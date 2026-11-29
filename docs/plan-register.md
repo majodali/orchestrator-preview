@@ -8,4 +8,4 @@ One line per node: identifier, stage, hold, title, documents.
 Dependencies are in the state file, not in sibling order.
 
 - P1-N001 [broken-down] Fixture line of work
-  - P1-N002 [identified] Fixture leaf for a write
+  - P1-N002 [planned] Fixture leaf for a write
