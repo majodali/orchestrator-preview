@@ -16,4 +16,4 @@ None.
 ## Upcoming
 
 - [ ] **Fixture line of work** (P1-N001) — When: not dated. Status: broken-down, in progress, its children carry the work. Pointer: `orchestration/state.json`.
-- [ ] **Fixture leaf for a write** (P1-N002) — When: not dated. Status: identified, ready, starts automatically. Pointer: `orchestration/state.json`.
+- [ ] **Fixture leaf for a write** (P1-N002) — When: not dated. Status: identified, in flight. Pointer: `orchestration/state.json`.

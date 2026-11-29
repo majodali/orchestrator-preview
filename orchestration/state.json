@@ -39,6 +39,26 @@
       "note": null
     }
   ],
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "T001",
+      "node": "P1-N002",
+      "step": "plan",
+      "status": "open",
+      "role": "planner",
+      "model": null,
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-11-29T20:16:08Z",
+      "closed": null,
+      "base": "3944e9a52a726e9a203d13f82fb65827f8eed4a1",
+      "ref": null,
+      "pr": null,
+      "summary": null,
+      "notes": null
+    }
+  ],
   "decisions": []
 }
