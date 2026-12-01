@@ -12,11 +12,11 @@ Nothing.
 
 ## Ready, starting automatically when the loop runs
 
-- Fixture leaf for a write (P1-N002) [planned]
+None.
 
 ## In flight
 
-None.
+- Fixture leaf for a write (P1-N002) [planned] — T002
 
 ## In progress, children carry the work
 

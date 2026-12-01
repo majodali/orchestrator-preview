@@ -58,6 +58,25 @@
       "pr": null,
       "summary": "Exercised the fixture node for P2-N073 criterion 11's write check: claimed and closed via the preview endpoint.",
       "notes": null
+    },
+    {
+      "id": "T002",
+      "node": "P1-N002",
+      "step": "specify",
+      "status": "open",
+      "role": "planner",
+      "model": null,
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-12-01T10:56:12Z",
+      "closed": null,
+      "base": "b8b0d727500edccf8ca57a73d9d7a240d3f89990",
+      "ref": null,
+      "pr": null,
+      "summary": "Preview exercise for P2-N111 criterion 12.",
+      "notes": null
     }
   ],
   "decisions": []
