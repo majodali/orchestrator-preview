@@ -13,27 +13,83 @@
       "after": [],
       "hold": null,
       "start": "auto",
+      "nextStep": "execute",
       "docs": {
         "plan": null,
         "spec": null
       },
       "done": null,
-      "note": "Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work."
+      "note": "Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work. Reset 2026-12-01 at the owner's instruction (D293), with nodes for P2-N111's criterion 12."
     },
     {
       "id": "P1-N002",
       "kind": "work",
       "title": "Fixture leaf for a write",
       "outcome": "A preview run has a node it can claim, update and close.",
-      "stage": "planned",
+      "stage": "identified",
+      "parent": "P1-N001",
+      "repository": null,
+      "after": [],
+      "hold": null,
+      "start": "auto",
+      "nextStep": "execute",
+      "docs": {
+        "plan": null,
+        "spec": null
+      },
+      "done": null,
+      "note": null
+    },
+    {
+      "id": "P1-N003",
+      "kind": "work",
+      "title": "Fixture node to be broken down",
+      "outcome": "A specified node whose next step is a break down.",
+      "stage": "specified",
+      "parent": "P1-N001",
+      "repository": null,
+      "after": [],
+      "hold": null,
+      "start": "auto",
+      "nextStep": "break down",
+      "docs": {
+        "plan": null,
+        "spec": null
+      },
+      "done": null,
+      "note": null
+    },
+    {
+      "id": "P1-N004",
+      "kind": "work",
+      "title": "Fixture node with its work in another repository",
+      "outcome": "A node at a planning stage whose work is in another repository than the coordinating one.",
+      "stage": "identified",
       "parent": "P1-N001",
       "repository": "majodali/project-orchestrator-service",
       "after": [],
-      "hold": {
-        "kind": "gated",
-        "reason": "T002: Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next."
-      },
+      "hold": null,
       "start": "auto",
+      "nextStep": "execute",
+      "docs": {
+        "plan": null,
+        "spec": null
+      },
+      "done": null,
+      "note": null
+    },
+    {
+      "id": "P1-N005",
+      "kind": "work",
+      "title": "Fixture node to be executed",
+      "outcome": "A specified node whose next step is execute.",
+      "stage": "specified",
+      "parent": "P1-N001",
+      "repository": null,
+      "after": [],
+      "hold": null,
+      "start": "auto",
+      "nextStep": "execute",
       "docs": {
         "plan": null,
         "spec": null
@@ -42,45 +98,6 @@
       "note": null
     }
   ],
-  "tasks": [
-    {
-      "id": "T001",
-      "node": "P1-N002",
-      "step": "plan",
-      "status": "closed",
-      "role": "planner",
-      "model": null,
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-11-29T20:16:08Z",
-      "closed": "2026-11-29T20:16:26Z",
-      "base": "3944e9a52a726e9a203d13f82fb65827f8eed4a1",
-      "ref": null,
-      "pr": null,
-      "summary": "Exercised the fixture node for P2-N073 criterion 11's write check: claimed and closed via the preview endpoint.",
-      "notes": null
-    },
-    {
-      "id": "T002",
-      "node": "P1-N002",
-      "step": "specify",
-      "status": "needs-judgment",
-      "role": "planner",
-      "model": null,
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-01T10:56:12Z",
-      "closed": "2026-12-01T10:56:53Z",
-      "base": "b8b0d727500edccf8ca57a73d9d7a240d3f89990",
-      "ref": null,
-      "pr": null,
-      "summary": "Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next.",
-      "notes": null
-    }
-  ],
+  "tasks": [],
   "decisions": []
 }

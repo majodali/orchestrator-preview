@@ -8,13 +8,14 @@ its stage and its outcome. The state file holds the rest.
 
 ## Waiting on the owner
 
-Gated nodes:
-
-- Fixture leaf for a write (P1-N002) [majodali/project-orchestrator-service]: T002: Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next.
+Nothing.
 
 ## Ready, starting automatically when the loop runs
 
-None.
+- Fixture leaf for a write (P1-N002) [identified]
+- Fixture node to be broken down (P1-N003) [specified]
+- Fixture node with its work in another repository (P1-N004) [majodali/project-orchestrator-service] [identified]
+- Fixture node to be executed (P1-N005) [specified]
 
 ## In flight
 
@@ -40,10 +41,16 @@ Stage: broken-down, in progress, its children carry the work.
 
 A preview deployment has a plan to read and write that is not a real project's.
 
-Note: Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work.
+Note: Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work. Reset 2026-12-01 at the owner's instruction (D293), with nodes for P2-N111's criterion 12.
 
-- **Fixture leaf for a write** (P1-N002, planned, gated: T002: Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next.) [majodali/project-orchestrator-service]
+- **Fixture leaf for a write** (P1-N002, identified)
   A preview run has a node it can claim, update and close.
+- **Fixture node to be broken down** (P1-N003, specified)
+  A specified node whose next step is a break down.
+- **Fixture node with its work in another repository** (P1-N004, identified) [majodali/project-orchestrator-service]
+  A node at a planning stage whose work is in another repository than the coordinating one.
+- **Fixture node to be executed** (P1-N005, specified)
+  A specified node whose next step is execute.
 
 ## Decisions taken
 
