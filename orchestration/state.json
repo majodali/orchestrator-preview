@@ -27,7 +27,7 @@
       "outcome": "A preview run has a node it can claim, update and close.",
       "stage": "planned",
       "parent": "P1-N001",
-      "repository": null,
+      "repository": "majodali/project-orchestrator-service",
       "after": [],
       "hold": null,
       "start": "auto",

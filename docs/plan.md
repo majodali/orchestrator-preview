@@ -16,7 +16,7 @@ None.
 
 ## In flight
 
-- Fixture leaf for a write (P1-N002) [planned] — T002
+- Fixture leaf for a write (P1-N002) [majodali/project-orchestrator-service] [planned] — T002
 
 ## In progress, children carry the work
 
@@ -40,7 +40,7 @@ A preview deployment has a plan to read and write that is not a real project's.
 
 Note: Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work.
 
-- **Fixture leaf for a write** (P1-N002, planned)
+- **Fixture leaf for a write** (P1-N002, planned) [majodali/project-orchestrator-service]
   A preview run has a node it can claim, update and close.
 
 ## Decisions taken
