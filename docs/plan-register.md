@@ -8,4 +8,4 @@ One line per node: identifier, stage, hold, title, documents.
 Dependencies are in the state file, not in sibling order.
 
 - P1-N001 [broken-down] Fixture line of work
-  - P1-N002 [planned] Fixture leaf for a write
+  - P1-N002 [planned] [gated: T002: Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next.] Fixture leaf for a write

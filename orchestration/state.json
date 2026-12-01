@@ -29,7 +29,10 @@
       "parent": "P1-N001",
       "repository": "majodali/project-orchestrator-service",
       "after": [],
-      "hold": null,
+      "hold": {
+        "kind": "gated",
+        "reason": "T002: Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next."
+      },
       "start": "auto",
       "docs": {
         "plan": null,
@@ -63,7 +66,7 @@
       "id": "T002",
       "node": "P1-N002",
       "step": "specify",
-      "status": "open",
+      "status": "needs-judgment",
       "role": "planner",
       "model": null,
       "tokens": {
@@ -71,11 +74,11 @@
         "out": null
       },
       "opened": "2026-12-01T10:56:12Z",
-      "closed": null,
+      "closed": "2026-12-01T10:56:53Z",
       "base": "b8b0d727500edccf8ca57a73d9d7a240d3f89990",
       "ref": null,
       "pr": null,
-      "summary": "Preview exercise for P2-N111 criterion 12.",
+      "summary": "Scope changed during T002: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Preview exercise: closing a specify step without next.",
       "notes": null
     }
   ],
