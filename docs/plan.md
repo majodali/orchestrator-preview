@@ -18,7 +18,7 @@ Nothing.
 
 ## In flight
 
-None.
+- Verification of Fixture node to be executed (P1-N006) [specified] — T002
 
 ## In progress, children carry the work
 
@@ -51,6 +51,8 @@ Note: Fixture for previews of majodali/project-orchestrator-service (D150). Noth
   A node at a planning stage whose work is in another repository than the coordinating one.
 - **Fixture node to be executed** (P1-N005, verifying)
   A specified node whose next step is execute.
+  - check: **Verification of Fixture node to be executed** (P1-N006, specified)
+    P1-N005 is verified against its outcome.
 
 ## Decisions taken
 

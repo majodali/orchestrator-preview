@@ -138,6 +138,27 @@
       "summary": "Fixture pull request opened by the attached assistant (D466 of majodali/project-orchestrator) so this close has a real pull request to name; closed under the opening session's name, for P2-N127 criterion 12.",
       "notes": null,
       "taken": "assistant"
+    },
+    {
+      "id": "T002",
+      "node": "P1-N006",
+      "step": "verify",
+      "status": "open",
+      "role": "reviewer",
+      "model": null,
+      "session": "session_015Vm2MuBeQZve9M2xraAqcj",
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-12-03T21:14:56Z",
+      "closed": null,
+      "base": "16e5163e15d0f1e6c4141fb8360f3a3c16ab8aa7",
+      "ref": null,
+      "pr": null,
+      "summary": null,
+      "notes": null,
+      "taken": "assistant"
     }
   ],
   "decisions": []
