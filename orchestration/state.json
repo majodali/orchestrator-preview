@@ -83,8 +83,27 @@
       "kind": "work",
       "title": "Fixture node to be executed",
       "outcome": "A specified node whose next step is execute.",
-      "stage": "executing",
+      "stage": "verifying",
       "parent": "P1-N001",
+      "repository": null,
+      "after": [],
+      "hold": null,
+      "start": "auto",
+      "nextStep": "execute",
+      "docs": {
+        "plan": null,
+        "spec": null
+      },
+      "done": null,
+      "note": null
+    },
+    {
+      "id": "P1-N006",
+      "kind": "check",
+      "title": "Verification of Fixture node to be executed",
+      "outcome": "P1-N005 is verified against its outcome.",
+      "stage": "specified",
+      "parent": "P1-N005",
       "repository": null,
       "after": [],
       "hold": null,
@@ -103,7 +122,7 @@
       "id": "T001",
       "node": "P1-N005",
       "step": "execute",
-      "status": "open",
+      "status": "closed",
       "role": "implementer",
       "model": null,
       "session": "session_015Vm2MrNtkAKVyHcnzXhvCw",
@@ -112,11 +131,11 @@
         "out": null
       },
       "opened": "2026-12-03T20:16:38Z",
-      "closed": null,
+      "closed": "2026-12-03T21:14:30Z",
       "base": "377af0a384ae304b6196ee821c8c29eeafde547a",
-      "ref": null,
-      "pr": null,
-      "summary": null,
+      "ref": "7583171bc0653052a10684d0e73a47619004e354",
+      "pr": "majodali/orchestrator-preview#1",
+      "summary": "Fixture pull request opened by the attached assistant (D466 of majodali/project-orchestrator) so this close has a real pull request to name; closed under the opening session's name, for P2-N127 criterion 12.",
       "notes": null,
       "taken": "assistant"
     }

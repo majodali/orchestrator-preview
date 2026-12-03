@@ -18,11 +18,12 @@ Nothing.
 
 ## In flight
 
-- Fixture node to be executed (P1-N005) [executing] — T001
+None.
 
 ## In progress, children carry the work
 
 - Fixture line of work (P1-N001) [broken-down]
+- Fixture node to be executed (P1-N005) [verifying]
 
 ## Waiting on a dependency
 
@@ -48,7 +49,7 @@ Note: Fixture for previews of majodali/project-orchestrator-service (D150). Noth
   A specified node whose next step is a break down.
 - **Fixture node with its work in another repository** (P1-N004, identified) [majodali/project-orchestrator-service]
   A node at a planning stage whose work is in another repository than the coordinating one.
-- **Fixture node to be executed** (P1-N005, executing)
+- **Fixture node to be executed** (P1-N005, verifying)
   A specified node whose next step is execute.
 
 ## Decisions taken

@@ -11,4 +11,4 @@ Dependencies are in the state file, not in sibling order.
   - P1-N002 [identified] Fixture leaf for a write
   - P1-N003 [specified] Fixture node to be broken down
   - P1-N004 [identified] Fixture node with its work in another repository
-  - P1-N005 [executing] Fixture node to be executed
+  - P1-N005 [verifying] Fixture node to be executed
