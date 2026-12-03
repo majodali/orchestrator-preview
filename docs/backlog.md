@@ -19,4 +19,4 @@ None.
 - [ ] **Fixture leaf for a write** (P1-N002) — When: not dated. Status: identified, ready, starts automatically. Pointer: `orchestration/state.json`.
 - [ ] **Fixture node to be broken down** (P1-N003) — When: not dated. Status: specified, ready, starts automatically. Pointer: `orchestration/state.json`.
 - [ ] **Fixture node with its work in another repository** (P1-N004) [majodali/project-orchestrator-service] — When: not dated. Status: identified, ready, starts automatically. Pointer: `orchestration/state.json`.
-- [ ] **Fixture node to be executed** (P1-N005) — When: not dated. Status: specified, ready, starts automatically. Pointer: `orchestration/state.json`.
+- [ ] **Fixture node to be executed** (P1-N005) — When: not dated. Status: executing, in flight. Pointer: `orchestration/state.json`.

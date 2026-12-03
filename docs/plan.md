@@ -15,11 +15,10 @@ Nothing.
 - Fixture leaf for a write (P1-N002) [identified]
 - Fixture node to be broken down (P1-N003) [specified]
 - Fixture node with its work in another repository (P1-N004) [majodali/project-orchestrator-service] [identified]
-- Fixture node to be executed (P1-N005) [specified]
 
 ## In flight
 
-None.
+- Fixture node to be executed (P1-N005) [executing] — T001
 
 ## In progress, children carry the work
 
@@ -49,7 +48,7 @@ Note: Fixture for previews of majodali/project-orchestrator-service (D150). Noth
   A specified node whose next step is a break down.
 - **Fixture node with its work in another repository** (P1-N004, identified) [majodali/project-orchestrator-service]
   A node at a planning stage whose work is in another repository than the coordinating one.
-- **Fixture node to be executed** (P1-N005, specified)
+- **Fixture node to be executed** (P1-N005, executing)
   A specified node whose next step is execute.
 
 ## Decisions taken
