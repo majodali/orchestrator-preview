@@ -8,7 +8,9 @@ its stage and its outcome. The state file holds the rest.
 
 ## Waiting on the owner
 
-Nothing.
+Gated nodes:
+
+- Fixture leaf for a write (P1-N002) [majodali/project-orchestrator-service]: T003: Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction).
 
 ## Ready, starting automatically when the loop runs
 
@@ -17,7 +19,6 @@ Nothing.
 
 ## In flight
 
-- Fixture leaf for a write (P1-N002) [majodali/project-orchestrator-service] [identified] — T003
 - Verification of Fixture node to be executed (P1-N006) [specified] — T002
 
 ## In progress, children carry the work
@@ -43,7 +44,7 @@ A preview deployment has a plan to read and write that is not a real project's.
 
 Note: Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work. Reset 2026-12-01 at the owner's instruction (D293), with nodes for P2-N111's criterion 12.
 
-- **Fixture leaf for a write** (P1-N002, identified) [majodali/project-orchestrator-service]
+- **Fixture leaf for a write** (P1-N002, identified, gated: T003: Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction).) [majodali/project-orchestrator-service]
   A preview run has a node it can claim, update and close.
 - **Fixture node to be broken down** (P1-N003, specified)
   A specified node whose next step is a break down.

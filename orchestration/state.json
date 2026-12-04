@@ -30,7 +30,10 @@
       "parent": "P1-N001",
       "repository": "majodali/project-orchestrator-service",
       "after": [],
-      "hold": null,
+      "hold": {
+        "kind": "gated",
+        "reason": "T003: Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction)."
+      },
       "start": "auto",
       "nextStep": "execute",
       "docs": {
@@ -164,7 +167,7 @@
       "id": "T003",
       "node": "P1-N002",
       "step": "plan",
-      "status": "open",
+      "status": "needs-judgment",
       "role": "planner",
       "model": null,
       "session": "session_015Vm2Ms5GNdF7XPDPTW1zJX",
@@ -173,11 +176,11 @@
         "out": null
       },
       "opened": "2026-12-04T00:51:57Z",
-      "closed": null,
+      "closed": "2026-12-04T00:52:56Z",
       "base": "08c10aef1f261613fdced76b170a1e83ca263243",
       "ref": null,
       "pr": null,
-      "summary": "P2-N196 criterion 13 exercise: dirty the fixture the way D293 describes.",
+      "summary": "Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction).",
       "notes": null,
       "taken": "assistant"
     }
