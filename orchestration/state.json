@@ -159,6 +159,27 @@
       "summary": null,
       "notes": null,
       "taken": "assistant"
+    },
+    {
+      "id": "T003",
+      "node": "P1-N002",
+      "step": "plan",
+      "status": "open",
+      "role": "planner",
+      "model": null,
+      "session": "session_015Vm2Ms5GNdF7XPDPTW1zJX",
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-12-04T00:51:57Z",
+      "closed": null,
+      "base": "08c10aef1f261613fdced76b170a1e83ca263243",
+      "ref": null,
+      "pr": null,
+      "summary": "P2-N196 criterion 13 exercise: dirty the fixture the way D293 describes.",
+      "notes": null,
+      "taken": "assistant"
     }
   ],
   "decisions": []

@@ -12,12 +12,12 @@ Nothing.
 
 ## Ready, starting automatically when the loop runs
 
-- Fixture leaf for a write (P1-N002) [identified]
 - Fixture node to be broken down (P1-N003) [specified]
 - Fixture node with its work in another repository (P1-N004) [majodali/project-orchestrator-service] [identified]
 
 ## In flight
 
+- Fixture leaf for a write (P1-N002) [identified] — T003
 - Verification of Fixture node to be executed (P1-N006) [specified] — T002
 
 ## In progress, children carry the work
