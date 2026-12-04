@@ -5,8 +5,8 @@
     {
       "id": "P1-N001",
       "kind": "work",
-      "title": "Fixture line of work",
-      "outcome": "A preview deployment has a plan to read and write that is not a real project's.",
+      "title": "The fixture plan this preview exercises",
+      "outcome": "The fixture carries one leaf offering each step a preview exercise needs, reset by every preview deploy (P2-N196).",
       "stage": "broken-down",
       "parent": null,
       "repository": null,
@@ -19,21 +19,18 @@
         "spec": null
       },
       "done": null,
-      "note": "Fixture for previews of majodali/project-orchestrator-service (D150). Nothing here is real work. Reset 2026-12-01 at the owner's instruction (D293), with nodes for P2-N111's criterion 12."
+      "note": "The fixture's own root (D293's reset state)."
     },
     {
       "id": "P1-N002",
       "kind": "work",
       "title": "Fixture leaf for a write",
-      "outcome": "A preview run has a node it can claim, update and close.",
+      "outcome": null,
       "stage": "identified",
       "parent": "P1-N001",
-      "repository": "majodali/project-orchestrator-service",
+      "repository": null,
       "after": [],
-      "hold": {
-        "kind": "gated",
-        "reason": "T003: Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction)."
-      },
+      "hold": null,
       "start": "auto",
       "nextStep": "execute",
       "docs": {
@@ -41,13 +38,13 @@
         "spec": null
       },
       "done": null,
-      "note": null
+      "note": "Offers plan, to a planner exercise (docs/runbook.md, O-prev-7)."
     },
     {
       "id": "P1-N003",
       "kind": "work",
-      "title": "Fixture node to be broken down",
-      "outcome": "A specified node whose next step is a break down.",
+      "title": "Fixture leaf offering break down",
+      "outcome": "A fixture leaf a planner takes break down on.",
       "stage": "specified",
       "parent": "P1-N001",
       "repository": null,
@@ -65,8 +62,8 @@
     {
       "id": "P1-N004",
       "kind": "work",
-      "title": "Fixture node with its work in another repository",
-      "outcome": "A node at a planning stage whose work is in another repository than the coordinating one.",
+      "title": "Fixture leaf claimed in another repository",
+      "outcome": null,
       "stage": "identified",
       "parent": "P1-N001",
       "repository": "majodali/project-orchestrator-service",
@@ -84,9 +81,9 @@
     {
       "id": "P1-N005",
       "kind": "work",
-      "title": "Fixture node to be executed",
-      "outcome": "A specified node whose next step is execute.",
-      "stage": "verifying",
+      "title": "Fixture leaf offering execute",
+      "outcome": "A fixture leaf an implementer takes execute on.",
+      "stage": "specified",
       "parent": "P1-N001",
       "repository": null,
       "after": [],
@@ -99,91 +96,8 @@
       },
       "done": null,
       "note": null
-    },
-    {
-      "id": "P1-N006",
-      "kind": "check",
-      "title": "Verification of Fixture node to be executed",
-      "outcome": "P1-N005 is verified against its outcome.",
-      "stage": "specified",
-      "parent": "P1-N005",
-      "repository": null,
-      "after": [],
-      "hold": null,
-      "start": "auto",
-      "nextStep": "execute",
-      "docs": {
-        "plan": null,
-        "spec": null
-      },
-      "done": null,
-      "note": null
     }
   ],
-  "tasks": [
-    {
-      "id": "T001",
-      "node": "P1-N005",
-      "step": "execute",
-      "status": "closed",
-      "role": "implementer",
-      "model": null,
-      "session": "session_015Vm2MrNtkAKVyHcnzXhvCw",
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-03T20:16:38Z",
-      "closed": "2026-12-03T21:14:30Z",
-      "base": "377af0a384ae304b6196ee821c8c29eeafde547a",
-      "ref": "7583171bc0653052a10684d0e73a47619004e354",
-      "pr": "majodali/orchestrator-preview#1",
-      "summary": "Fixture pull request opened by the attached assistant (D466 of majodali/project-orchestrator) so this close has a real pull request to name; closed under the opening session's name, for P2-N127 criterion 12.",
-      "notes": null,
-      "taken": "assistant"
-    },
-    {
-      "id": "T002",
-      "node": "P1-N006",
-      "step": "verify",
-      "status": "open",
-      "role": "reviewer",
-      "model": null,
-      "session": "session_015Vm2MuBeQZve9M2xraAqcj",
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-03T21:14:56Z",
-      "closed": null,
-      "base": "16e5163e15d0f1e6c4141fb8360f3a3c16ab8aa7",
-      "ref": null,
-      "pr": null,
-      "summary": null,
-      "notes": null,
-      "taken": "assistant"
-    },
-    {
-      "id": "T003",
-      "node": "P1-N002",
-      "step": "plan",
-      "status": "needs-judgment",
-      "role": "planner",
-      "model": null,
-      "session": "session_015Vm2Ms5GNdF7XPDPTW1zJX",
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-04T00:51:57Z",
-      "closed": "2026-12-04T00:52:56Z",
-      "base": "08c10aef1f261613fdced76b170a1e83ca263243",
-      "ref": null,
-      "pr": null,
-      "summary": "Scope changed during T003: the node's title, outcome, parent, repository, dependencies or documents differ from its base commit. Given status closed: Dirtying exercise for P2-N196 criterion 13 (D293 reproduction).",
-      "notes": null,
-      "taken": "assistant"
-    }
-  ],
+  "tasks": [],
   "decisions": []
 }
