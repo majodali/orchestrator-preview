@@ -98,6 +98,28 @@
       "note": null
     }
   ],
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "T001",
+      "node": "P1-N002",
+      "step": "plan",
+      "status": "open",
+      "role": "planner",
+      "model": null,
+      "session": "deploy-smoke-test",
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-12-05T23:08:34Z",
+      "closed": null,
+      "base": "965a4b5b53417d850827cba95cffdbeed78374ab",
+      "ref": null,
+      "pr": null,
+      "summary": null,
+      "notes": null,
+      "taken": "service"
+    }
+  ],
   "decisions": []
 }
