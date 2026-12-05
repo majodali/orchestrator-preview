@@ -102,6 +102,28 @@
       "note": null
     }
   ],
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "T001",
+      "node": "P1-N002",
+      "step": "plan",
+      "status": "open",
+      "role": "planner",
+      "model": null,
+      "session": "session_015Vm2MuBeQZve9M2xraAqcj",
+      "tokens": {
+        "in": null,
+        "out": null
+      },
+      "opened": "2026-12-05T22:05:27Z",
+      "closed": null,
+      "base": "cc94d153a5dea79f31c2f273c32d4c42029eb7bb",
+      "ref": null,
+      "pr": null,
+      "summary": "One claim on the fixture so a run starts under the budgeted root, for P6-N011 criterion 2 (D552).",
+      "notes": null,
+      "taken": "assistant"
+    }
+  ],
   "decisions": []
 }
