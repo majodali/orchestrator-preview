@@ -41,7 +41,7 @@ Stage: broken-down, in progress, its children carry the work.
 
 The fixture carries one leaf offering each step a preview exercise needs, reset by every preview deploy (P2-N196).
 
-Note: The fixture's own root (D293's reset state). Carries a budget so this project's own run exists for P6-N011's criterion 2 to read (D526: that criterion is read against a run of this fixture project, not of majodali/project-orchestrator); the far `until` date means the run is never ended by the budget itself.
+Note: The fixture's own root (D293's reset state).
 
 - **Fixture leaf for a write** (P1-N002, identified)
   Note: Offers plan, to a planner exercise (docs/runbook.md, O-prev-7).

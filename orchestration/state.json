@@ -19,11 +19,7 @@
         "spec": null
       },
       "done": null,
-      "note": "The fixture's own root (D293's reset state). Carries a budget so this project's own run exists for P6-N011's criterion 2 to read (D526: that criterion is read against a run of this fixture project, not of majodali/project-orchestrator); the far `until` date means the run is never ended by the budget itself.",
-      "budget": {
-        "pullRequests": null,
-        "until": "2099-12-31"
-      }
+      "note": "The fixture's own root (D293's reset state)."
     },
     {
       "id": "P1-N002",
@@ -102,28 +98,6 @@
       "note": null
     }
   ],
-  "tasks": [
-    {
-      "id": "T001",
-      "node": "P1-N002",
-      "step": "plan",
-      "status": "stale",
-      "role": "planner",
-      "model": null,
-      "session": "session_015Vm2MuBeQZve9M2xraAqcj",
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-05T22:05:27Z",
-      "closed": "2026-12-05T22:06:03Z",
-      "base": "cc94d153a5dea79f31c2f273c32d4c42029eb7bb",
-      "ref": null,
-      "pr": null,
-      "summary": "The claim was made to start a run for P6-N011 criterion 2. No run started: a run starts only at a fire attempt, and this project has no fire settings. Nothing else was changed.",
-      "notes": null,
-      "taken": "assistant"
-    }
-  ],
+  "tasks": [],
   "decisions": []
 }
