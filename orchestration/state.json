@@ -57,7 +57,7 @@
         "spec": null
       },
       "done": null,
-      "note": null
+      "note": "P2-N192 criterion 16 exercise: this line was added by a hand-made commit, not through the service, to prove the mirror's divergence detection against this fixture."
     },
     {
       "id": "P1-N004",
