@@ -107,7 +107,7 @@
       "id": "T001",
       "node": "P1-N002",
       "step": "plan",
-      "status": "open",
+      "status": "stale",
       "role": "planner",
       "model": null,
       "session": "session_015Vm2MuBeQZve9M2xraAqcj",
@@ -116,11 +116,11 @@
         "out": null
       },
       "opened": "2026-12-05T22:05:27Z",
-      "closed": null,
+      "closed": "2026-12-05T22:06:03Z",
       "base": "cc94d153a5dea79f31c2f273c32d4c42029eb7bb",
       "ref": null,
       "pr": null,
-      "summary": "One claim on the fixture so a run starts under the budgeted root, for P6-N011 criterion 2 (D552).",
+      "summary": "The claim was made to start a run for P6-N011 criterion 2. No run started: a run starts only at a fire attempt, and this project has no fire settings. Nothing else was changed.",
       "notes": null,
       "taken": "assistant"
     }
