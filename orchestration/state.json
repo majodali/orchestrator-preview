@@ -250,7 +250,7 @@
       "id": "T008",
       "node": "P1-N002",
       "step": "plan",
-      "status": "open",
+      "status": "stale",
       "role": "planner",
       "model": null,
       "session": "deploy-smoke-test",
@@ -259,11 +259,11 @@
         "out": null
       },
       "opened": "2026-12-07T04:01:53Z",
-      "closed": null,
+      "closed": "2026-12-07T04:01:59Z",
       "base": "1afcf904117501ad670d88b5876949583e8a682c",
       "ref": null,
       "pr": null,
-      "summary": null,
+      "summary": "Deploy smoke test (node P2-N134): exercises a write against the fixture only.",
       "notes": null,
       "taken": "service"
     }
