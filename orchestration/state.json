@@ -99,5 +99,11 @@
     }
   ],
   "tasks": [],
-  "decisions": []
+  "decisions": [],
+  "highlights": {
+    "text": "Mirror check for P2-N195, criterion 5, made by the attached assistant on 2026-12-07.",
+    "at": "2026-12-07T05:04:21Z",
+    "session": "session_015Vm2MuBeQZve9M2xraAqcj",
+    "sha": "c428e4d5cd5eb50b3a33d896f823e66e8230285e"
+  }
 }
