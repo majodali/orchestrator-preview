@@ -52,3 +52,5 @@
 {"ts":"2026-12-08T06:51:48Z","event":"state-written","task":"T019","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"e58101741c5dab285a8efe1113c44eb1ce35c192","note":"task_close T019 stale: Deploy smoke test (node P2-N134): exercises a write against the fixture only."}
 {"ts":"2026-12-08T06:51:48Z","event":"step-offered","node":"P1-N002","step":"plan"}
 {"ts":"2026-12-08T08:11:10Z","event":"state-written","task":"T020","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"afdeda1057047f2f3f8ebebbcce1728dfe269c6b","note":"task_open T020 on P1-N002, plan"}
+{"ts":"2026-12-08T08:11:18Z","event":"state-written","task":"T020","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"d98e89d41e8e0d0fd5e87e4afed12a9b3839cadb","note":"task_close T020 stale: Deploy smoke test (node P2-N134): exercises a write against the fixture only."}
+{"ts":"2026-12-08T08:11:18Z","event":"step-offered","node":"P1-N002","step":"plan"}
