@@ -1,4 +1,1 @@
-{"ts":"2026-12-19T12:31:33Z","event":"state-written","task":null,"node":null,"stage":null,"role":null,"model":null,"session":"preview-reset-workflow","ref":"2df62dbfd244dc3eec6b7ff81e3ecdf7564eed65","note":"reset by preview-reset-workflow"}
-{"ts":"2026-12-20T12:37:23Z","event":"state-written","task":"T001","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"e99c9c857b886b91fce2ff32050c1d3df88e88cb","note":"task_open T001 on P1-N002, plan"}
-{"ts":"2026-12-20T12:37:28Z","event":"state-written","task":"T001","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"4ba4abab004cf6f70e3c7fe9a9928b3b31fcc32a","note":"task_close T001 stale: Deploy smoke test (node P2-N134): exercises a write against the fixture only."}
-{"ts":"2026-12-20T12:37:28Z","event":"step-offered","node":"P1-N002","step":"plan"}
+{"ts":"2026-12-20T12:37:36Z","event":"state-written","task":null,"node":null,"stage":null,"role":null,"model":null,"session":"preview-reset-workflow","ref":"475338cb4e293d3298ba4e9de444775de4aa596e","note":"reset by preview-reset-workflow"}
