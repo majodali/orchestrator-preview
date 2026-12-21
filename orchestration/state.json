@@ -98,28 +98,6 @@
       "note": null
     }
   ],
-  "tasks": [
-    {
-      "id": "T001",
-      "node": "P1-N002",
-      "step": "plan",
-      "status": "stale",
-      "role": "planner",
-      "model": null,
-      "session": "deploy-smoke-test",
-      "tokens": {
-        "in": null,
-        "out": null
-      },
-      "opened": "2026-12-21T15:46:59Z",
-      "closed": "2026-12-21T15:47:05Z",
-      "base": "a6bca7e96ad7f352908ff666f978aaead3e995a3",
-      "ref": null,
-      "pr": null,
-      "summary": "Deploy smoke test (node P2-N134): exercises a write against the fixture only.",
-      "notes": null,
-      "taken": "service"
-    }
-  ],
+  "tasks": [],
   "decisions": []
 }
