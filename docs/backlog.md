@@ -16,7 +16,7 @@ None.
 ## Upcoming
 
 - [ ] **The fixture plan this preview exercises** (P1-N001) — When: not dated. Status: broken-down, in progress, its children carry the work. Pointer: `orchestration/state.json`.
-- [ ] **Fixture leaf for a write** (P1-N002) — When: not dated. Status: identified, ready, starts automatically. Pointer: `orchestration/state.json`.
+- [ ] **Fixture leaf for a write** (P1-N002) — When: not dated. Status: identified, in flight. Pointer: `orchestration/state.json`.
 - [ ] **Fixture leaf offering break down** (P1-N003) — When: not dated. Status: specified, ready, starts automatically. Pointer: `orchestration/state.json`.
 - [ ] **Fixture leaf claimed in another repository** (P1-N004) [majodali/project-orchestrator-service] — When: not dated. Status: identified, ready, starts automatically. Pointer: `orchestration/state.json`.
 - [ ] **Fixture leaf offering execute** (P1-N005) — When: not dated. Status: specified, ready, starts automatically. Pointer: `orchestration/state.json`.
