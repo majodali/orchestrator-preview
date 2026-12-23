@@ -1,1 +1,2 @@
 {"ts":"2026-12-22T14:22:03Z","event":"state-written","task":null,"node":null,"stage":null,"role":null,"model":null,"session":"preview-reset-workflow","ref":"2bb055be261ba885c9fa27ac2d32c884a1fd9956","note":"reset by preview-reset-workflow"}
+{"ts":"2026-12-23T10:16:55Z","event":"state-written","task":"T001","node":"P1-N002","stage":null,"role":null,"model":null,"session":"deploy-smoke-test","ref":"bb003badfad93f4ece115817b65e8e8c7b561d13","note":"task_open T001 on P1-N002, plan"}
